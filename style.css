@@ -1,0 +1,103 @@
+#main-heading {
+  font-family: "Coiny", monospace;
+}
+
+h2 {
+  font-family: "Coiny", monospace;
+}
+
+h3 {
+  font-family: "Coiny", monospace;
+}
+
+.p2 {
+  color: darkred;
+  font-family: "Sono", monospace;
+}
+
+.firstLine {
+  color: blueviolet;
+  font-family: "Sono", monospace;
+}
+
+.footerP1 {
+  font-family: "Sono", monospace;
+}
+
+/* Header box */
+.header {
+  border: 3px solid black;
+  padding: 15px;
+  margin: 20px;
+  background-color: #f0f0f0;
+}
+
+/* Photo */
+img {
+  border: 2px dashed blue;
+  padding: 10px;
+  margin: 20px;
+  background-color: #fff;
+}
+
+/* Table */
+table {
+  border: 4px double green;
+  padding: 5px;
+  margin: 25px auto;
+  background-color: #fafafa;
+}
+
+h2 {
+  position: static;
+}
+
+button {
+  position: relative;
+  top: 5px;
+  left: 5px;
+}
+
+.footer {
+  position: absolute;
+  bottom: 5px;
+  right: 10px;
+}
+/* 10 Task */
+#main-heading {
+  font-size: 28px; /* px */
+}
+
+img {
+  width: 5%; /* % */
+  height: auto;
+}
+
+.p2 {
+  font-size: 1.1em; /* em */
+}
+
+button {
+  font-size: 0.9rem; /* rem */
+  padding: 0.4rem 0.8rem;
+}
+
+.left-box {
+  width: 45%;
+  float: left;
+  background-color: lightcoral;
+  padding: 10px;
+  margin: 5px;
+}
+
+.right-box {
+  width: 45%;
+  float: right;
+  background-color: lightseagreen;
+  padding: 10px;
+  margin: 5px;
+}
+
+.clearfix {
+  clear: both;
+}

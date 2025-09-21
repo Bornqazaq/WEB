@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Coiny&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Coiny&family=Sono:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="logoAny.png" rel="icon" />
+    <link href="style.css" rel="stylesheet" />
+    <title>My First Webpage</title>
+    <!-- Internal CSS -->
+    <style>
+      body {
+        background-color: lightblue;
+      }
+      h1 {
+        color: darkred;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Step 1. Headings and About Me -->
+    <div class="header">
+      <h1 id="main-heading">Nurbek Yerbulekov</h1>
+      <h2>Group SE-2436</h2>
+    </div>
+    <main>
+      <h3>About Me</h3>
+      <p style="color: blue; font-size: 20 px">
+        I am a student at Astana IT University. I am passionate about learning
+        new technologies and improving my skills every day.
+      </p>
+
+      <!-- Step 2. Lists -->
+      <h3>My Hobbies</h3>
+      <ol>
+        <li class="firstLine">Playing video games</li>
+        <li>Watching movies</li>
+        <li>Photography</li>
+      </ol>
+
+      <h3>My Favorite Websites</h3>
+      <ul>
+        <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
+        <li><a href="https://tiktok.com" target="_blank">TikTok</a></li>
+        <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+      </ul>
+
+      <!-- Step 3. Photo -->
+      <h3>My Photo</h3>
+      <img src="myphoto.png" alt="My Photo" width="200" />
+
+      <!-- Step 4. Button -->
+      <br /><br />
+      <button>Click Me</button>
+
+      <!-- Step 5. Table (Weekly Schedule) -->
+      <h3>My Weekly Schedule</h3>
+      <table border="1" cellpadding="5">
+        <tr>
+          <th>Subject</th>
+          <th>Day</th>
+          <th>Time</th>
+        </tr>
+        <tr>
+          <td>Software Design Patterns</td>
+          <td>Monday</td>
+          <td>2:00 PM - 3:50 PM</td>
+        </tr>
+        <tr>
+          <td>Design and Analysis of Algorithms</td>
+          <td>Tuesday</td>
+          <td>2:00 PM - 3:50 PM</td>
+        </tr>
+        <tr>
+          <td>Web Technologies I (Front End)</td>
+          <td>Friday</td>
+          <td>8:00 AM - 9:50 AM</td>
+        </tr>
+        <tr>
+          <td>Physical Education</td>
+          <td>Saturday</td>
+          <td>10:00 AM - 11:50 AM</td>
+        </tr>
+      </table>
+
+      <!-- Step 7. Emojis -->
+      <h3>My Mood Today</h3>
+      <p class="p2">Trying to do better &#128375; &#128516; &#128302;</p>
+      <div class="left-box">Left box</div>
+      <div class="right-box">Right box</div>
+      <div class="clearfix"></div>
+    </main>
+
+    <!-- Step 8. Form -->
+    <div>
+      <h3>Contact Me</h3>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" /><br /><br />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" /><br /><br />
+
+        <label for="color">Favorite Color:</label>
+        <input type="color" id="color" name="color" /><br /><br />
+
+        <input type="submit" value="Submit" />
+      </form>
+    </div>
+    <div class="footer">
+      <p class="footerP1">© 2025 Nurbek Yerbulekov</p>
+    </div>
+  </body>
+</html>
